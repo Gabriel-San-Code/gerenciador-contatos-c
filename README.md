@@ -17,7 +17,7 @@ Aplicação em linha de comando desenvolvida em C para gerenciamento de agenda d
 
 ## Como compilar e executar
 ```bash
-git clone [https://github.com/SEU-USUARIO/gerenciador-contatos-c.git](https://github.com/SEU-USUARIO/gerenciador-contatos-c.git)
+git clone [https://github.com/Gabriel-San-Code/gerenciador-contatos-c.git](https://github.com/Gabriel-San-Code/gerenciador-contatos-c.git)
 cd gerenciador-contatos-c
 gcc *.c -o contatos
 ./contatos
